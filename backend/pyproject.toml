@@ -29,7 +29,7 @@ geopy = "^2.4.1"
 flexparser = "^0.4"
 pydantic-core = "^2.27.2"
 importlib-metadata = "^8.5.0"
-garminconnect = "^0.2.25"
+garminconnect = ">=0.2.25,<0.4.0"
 websockets = "^14.1"
 timezonefinder = "^6.5.7"
 psycopg = {extras = ["binary", "pool"], version = "^3.2.3"}
